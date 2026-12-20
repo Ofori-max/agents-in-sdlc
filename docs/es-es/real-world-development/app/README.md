@@ -18,7 +18,7 @@ El taller sigue un único flujo continuo de Tailspin Toys:
 6. Añade el servidor Model Context Protocol (MCP) de Playwright y úsalo para explorar el filtrado en un navegador.
 7. Crea un agente personalizado de control de calidad (QA) y úsalo para revisar los requisitos, la cobertura y las pruebas de verificación.
 8. Revisa el cambio completo de filtrado y utiliza Agent Merge para la segunda PR.
-9. Usa el lienzo Database Explorer existente y, después, crea y prueba un lienzo de clasificación respaldado por el repositorio.
+9. Comprueba qué funciones de lienzo están disponibles; después, usa Database Explorer y crea y prueba un lienzo de clasificación respaldado por el repositorio. Si no tienes acceso a las funciones necesarias, registra el impedimento y utiliza la alternativa de solo lectura o continúa con el repaso.
 
 Para mantener el taller centrado, crearás dos PR: una para las valoraciones por estrellas y otra para el filtrado con las actualizaciones de instrucciones y de la habilidad, el perfil QA y las pruebas. Empieza cada una desde `main` actualizado. El flujo de filtrado y calidad comparte una sesión, un worktree y una rama para que puedas aprovechar el trabajo realizado mientras exploras cada herramienta. El ejercicio final del lienzo permanece en su propia sesión para que puedas centrarte en crear y probar la superficie compartida en lugar de repetir el flujo de PR.
 
